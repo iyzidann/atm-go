@@ -1,8 +1,8 @@
-# 💳 ATM Simulation CLI App (Golang + MySQL)
+# ATM Simulation CLI App (Golang + MySQL)
 
 Aplikasi Command Line Interface (CLI) untuk simulasi mesin ATM menggunakan bahasa Go dan MySQL.
 
-## ✅ Fitur
+## Fitur
 
 - Register akun baru
 - Login dan logout
@@ -12,7 +12,7 @@ Aplikasi Command Line Interface (CLI) untuk simulasi mesin ATM menggunakan bahas
 - Transfer antar akun
 - Riwayat transaksi
 
-## 🧱 Struktur Database
+## Struktur Database
 
 **Database:** `atm_db`
 
